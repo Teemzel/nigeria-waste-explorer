@@ -135,4 +135,4 @@ function lagosTables(){
  $('#ly').innerHTML='<tr><th>Year</th>'+DS.map(n=>'<th>'+n+'</th>').join('')+'<th>Total</th></tr>'+yr.map(r=>'<tr><td>'+r[0]+'</td>'+r.slice(1).map(v=>'<td>'+f(v/1e6,3)+'</td>').join('')+'</tr>').join('');
  $('#lm').innerHTML='<tr><th>Month</th>'+DS.map(n=>'<th>'+n+'</th>').join('')+'<th>Total</th></tr>'+LD.map((r,i)=>'<tr><td>'+MN[i%12].slice(0,3)+' '+(2022+Math.floor(i/12))+'</td>'+r.map(v=>'<td>'+f(v/1000,1)+'</td>').join('')+'</tr>').join('')}
 render();projHover();lagos();lagosHover();lagosTables();
-</script></body></html>
+</script></body></html> 
